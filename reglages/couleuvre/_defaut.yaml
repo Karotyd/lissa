@@ -1,0 +1,5 @@
+# Réglages du lot (toutes les planches de ce dossier ; NOM.yaml l'emporte).
+# Holbrook, North American Herpetology (2e éd., 1842), planche 16 (Coluber couperi), JPG.
+# ppp déclaré 96 (faux). Estimation du 06/12 : in-4°, 11 1/8 × 9 pouces (28,3 × 22,9 cm) ;
+# scan 1197 × 1626 px → 146 (hauteur) à 133 (largeur) ppp. Basse résolution : ×1,57 en A4.
+ppp_reel: 140

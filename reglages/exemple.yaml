@@ -1,0 +1,32 @@
+# Exemple de surcharges pour une planche : copier en reglages/NOM.yaml
+# (NOM = nom du fichier source sans extension, ex. mobot31753002839139_0259.yaml).
+# Seules les clés présentes remplacent les défauts de lissa/config.py.
+# Une clé inconnue est une erreur.
+
+nom: Digitalis purpurea         # nom lisible (informatif)
+notes: exemple, non utilisé par le traitement
+
+# Résolution réelle du scan (le ppp écrit dans les JP2 BHL, 800, est faux).
+ppp_reel: 325
+
+# Recadrage manuel : désactive la détection automatique.
+# rotation : degrés, sens trigonométrique (positif = antihoraire).
+# crop : [x, y, largeur, hauteur] en pixels, mesurés APRÈS la rotation.
+# rotation: 0.4
+# crop: [40, 60, 2800, 3850]
+
+# Couleur vers alpha (défauts dans lissa/config.py, revue du 17/11 ; valeurs ci-dessous : exemple).
+# seuil_transparence: 0.09
+# largeur_transition: 0.04
+
+# Taches
+# taches: false
+# taches_tampon_mm: 3.0
+
+# Point noir à la composition (percentile de clarté des encres). Désactivé par défaut.
+# point_noir: 0.5
+
+# Mise en page à l'export : marge minimale (fraction du petit côté de la feuille) et taille de la
+# planche en fraction de la zone utile (1 = elle la remplit ; 0.75 = 75 % de la largeur ou de la hauteur).
+# marge: 0.12
+# taille: 0.75

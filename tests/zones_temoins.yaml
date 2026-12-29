@@ -1,0 +1,29 @@
+# Zones témoins par échantillon (clé = suffixe du nom de fichier).
+# boite = [x0, y0, x1, y1] en fractions de la planche recadrée.
+"0259":
+  - nom: coin_sombre
+    boite: [0.00, 0.85, 0.25, 1.00]
+  - nom: graines_12_13
+    boite: [0.28, 0.62, 0.50, 0.84]
+"0309":
+  - nom: pavot_blanc
+    boite: [0.25, 0.05, 0.75, 0.33]
+  - nom: etamines_graines
+    boite: [0.05, 0.05, 0.25, 0.30]
+"0331":
+  - nom: coin_taches
+    boite: [0.00, 0.80, 0.50, 1.00]
+  - nom: pollen_fig9
+    boite: [0.08, 0.08, 0.30, 0.20]
+  - nom: etamines_fig6
+    boite: [0.15, 0.30, 0.32, 0.58]
+"0373":
+  - nom: fleurs_roses
+    boite: [0.08, 0.07, 0.38, 0.26]
+  - nom: fig6_fig7
+    boite: [0.08, 0.26, 0.45, 0.42]
+"0403":
+  - nom: fig3_WM_81
+    boite: [0.75, 0.68, 1.00, 1.00]
+  - nom: sores_fig1
+    boite: [0.62, 0.50, 0.95, 0.72]

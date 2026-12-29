@@ -1,0 +1,6 @@
+# Réglages du lot (toutes les planches de ce dossier ; NOM.yaml l'emporte).
+# Curtis's Botanical Magazine, 3e série (1862), planches 5289 à 5351, JPG (BHL).
+# ppp déclaré 25,4 (faux). Estimation du 06/12 : page « royal 8vo » ≈ 25 × 16 cm ; planches simples
+# 2125 × 3550 px → 355 (hauteur) à 340 (largeur) ppp. Planches dépliantes (5289, 5300) : numéro
+# imprimé de même taille (≈ 110 × 43 px) que sur les planches simples → même résolution. Incertitude ≈ ±5 %.
+ppp_reel: 350

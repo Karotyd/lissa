@@ -1,0 +1,40 @@
+[project]
+name = "lissa"
+version = "0.3.0"
+description = "Traitement de planches botaniques anciennes pour l'impression"
+license = "MIT"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "img2pdf>=0.6.3",
+    "numpy>=2.5.5",
+    "opencv-python>=5.0.0.93",
+    "pikepdf>=10.18.2",
+    "pillow>=13.0.0",
+    "pyside6-essentials>=6.12.0",
+    "pyyaml>=6.0.3",
+    "rich>=15.0.0",
+    "scikit-image>=0.26.0",
+    "tifffile>=2026.11.12",
+    "typer>=0.29.1",
+]
+
+[project.scripts]
+lissa = "lissa.cli:app"
+
+[project.gui-scripts]
+lissa-ui = "lissa.ui:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["lissa"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

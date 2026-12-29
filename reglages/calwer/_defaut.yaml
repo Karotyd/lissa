@@ -1,0 +1,6 @@
+# Réglages du lot (toutes les planches de ce dossier ; NOM.yaml l'emporte).
+# Calwers Käferbuch, 6e éd. (Schaufuss, 1916), planche I (noir et blanc), JPG.
+# ppp déclaré 25,4 (faux). Estimation du 06/12 : volume 18 × 26 cm ; scan 3561 × 5642 px
+# → 551 (hauteur) à 502 (largeur) ppp ; les proportions ne collent pas (scan recadré ?) : moyenne,
+# incertitude ≈ ±5 %.
+ppp_reel: 525
